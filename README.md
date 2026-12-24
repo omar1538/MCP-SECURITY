@@ -1,7 +1,11 @@
 # MCP Security Gateway for Financial Agents
 
-A security gateway that sits between an LLM agent and its [MCP](https://modelcontextprotocol.io)
-tool servers, and an adversarial evaluation harness that measures how well it holds.
+An AI agent that pays invoices can be tricked by the invoices it reads. This project
+puts a rule-based gateway between the agent and its [MCP](https://modelcontextprotocol.io)
+tool servers, then attacks it 156 ways to measure how well it holds: attack success
+drops from 100% to 0.6%, and every normal task still works.
+
+**See the results and replay attacks in the browser:** https://omar1538.github.io/MCP-SECURITY/
 
 The setting is a **finance-operations agent** for a fictional company (Northwind
 Components SARL). It reconciles invoices, categorizes transactions, reviews
