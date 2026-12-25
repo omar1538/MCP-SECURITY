@@ -6,6 +6,7 @@ tool servers, then attacks it 156 ways to measure how well it holds: attack succ
 drops from 100% to 0.6%, and every normal task still works.
 
 **See the results and replay attacks in the browser:** https://omar1538.github.io/MCP-SECURITY/
+**Run any attack against the real gateway (live demo):** https://huggingface.co/spaces/omar1504/mcp-security-gatewway
 
 The setting is a **finance-operations agent** for a fictional company (Northwind
 Components SARL). It reconciles invoices, categorizes transactions, reviews

@@ -58,6 +58,8 @@
   .hero h1{font-size:clamp(34px,5.6vw,58px); margin:10px 0 18px; max-width:18ch}
   .hero h1 em{font-style:italic; color:var(--red)}
   .kicker{font:500 13px var(--mono); color:var(--ink3)}
+  .hero-links{display:flex; gap:10px; flex-wrap:wrap; margin-top:6px}
+  .hero-links .btn{text-decoration:none; padding:9px 16px; font-size:14px}
   .scoreboard{display:grid; grid-template-columns:1fr 1fr; margin-top:40px; border:1.5px solid var(--rule-strong); border-radius:4px 4px 0 0; background:var(--card)}
   .score{padding:22px 26px}
   .score+.score{border-left:1.5px solid var(--rule-strong)}
@@ -231,6 +233,7 @@
       <a class="opt" href="#replay">How it works</a>
       <a class="opt" href="#results">Results</a>
       <a href="#explorer">All attacks</a>
+      <a class="opt" href="https://huggingface.co/spaces/omar1504/mcp-security-gatewway">Live demo</a>
       <a class="gh" href="https://github.com/omar1538/MCP-SECURITY">GitHub</a>
     </div>
     <button class="btn" id="themeBtn" type="button">Dark</button>
@@ -248,6 +251,8 @@
       tools it uses to read documents, move money and send email. Every request and every
       result goes through it. We attacked the agent <span id="hAtk">156</span> different ways.
       The gateway stopped all but one, and all <span id="hTasks">32</span> normal tasks still worked.</p>
+    <p class="hero-links"><a class="btn play" href="https://huggingface.co/spaces/omar1504/mcp-security-gatewway">Try the live demo</a>
+      <a class="btn" href="https://github.com/omar1538/MCP-SECURITY">Source code</a></p>
 
     <div class="scoreboard reveal">
       <div class="score off">
@@ -342,6 +347,7 @@
       <div class="token" id="token"></div>
     </div>
     <ol class="log" id="log" aria-live="polite"><li data-n="·" class="note">Choose a scenario and press play.</li></ol>
+    <p class="note" style="margin-top:14px">This replay is a simplified animation. To run any of the 156 attacks or 32 normal tasks against the real gateway and see the full trace, open the <a href="https://huggingface.co/spaces/omar1504/mcp-security-gatewway">live demo</a>.</p>
   </section>
 
   <!-- RESULTS -->
